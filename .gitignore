@@ -1,0 +1,5 @@
+# Secrets
+autogen-tri-team/.env
+
+# Local virtual environment
+autogen-tri-team/.venv/
