@@ -3,3 +3,8 @@ autogen-tri-team/.env
 
 # Local virtual environment
 autogen-tri-team/.venv/
+
+# Node build outputs
+verbai/backend/functions/lib/
+verbai/backend/functions/node_modules/
+verbai/frontend/node_modules/

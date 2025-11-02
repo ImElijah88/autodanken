@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "VerbAI",
+    "slug": "verbai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "51.0.0",
+    "platforms": ["ios", "android", "web"],
+    "assetBundlePatterns": ["**/*"],
+    "entryPoint": "./App.js",
+    "newArchEnabled": true
+  }
+}
